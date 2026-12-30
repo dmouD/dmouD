@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 24" fill="none">
+  <g stroke="#e8598a" stroke-width="2.1" stroke-linecap="round">
+    <rect x="2" y="7" width="19" height="13.4" rx="3.5"/><path d="M6 3l4 4m7-4-4 4m-5 5v3m7-3v3"/>
+  </g>
+  <text x="27" y="17.2" fill="#e8598a" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">Bilibili</text>
+</svg>

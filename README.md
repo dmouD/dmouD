@@ -1,45 +1,27 @@
-
-# Hello there
-
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" />
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/ridge-small.svg">
+    <img src="./assets/ridge.svg" width="100%" alt="Dm0u · Robotics, AI Agents, Dev Tools">
+  </picture>
 </p>
 
-## 🌐 About Me
+<p align="center">
+  <a href="https://github.com/dmouD/RouterAPI"><img alt="RouterAPI" src="./assets/RouterAPI.svg" width="140"></a>
+  <a href="https://github.com/dmouD/DMplan"><img alt="DMplan" src="./assets/DMplan.svg" width="120"></a>
+  <a href="https://github.com/dmouD/Easy-statemachine"><img alt="Easy-statemachine" src="./assets/Easy-statemachine.svg" width="206"></a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-dmouD-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dmouD)
-[![Blog](https://img.shields.io/badge/Blog-DCloud9-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dcloud9.top)
-[![Bilibili](https://img.shields.io/badge/Bilibili-Dm0u-FF6699?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/400201485)
+<div><img src="./assets/divider.svg" alt="" width="100%" height="1"></div>
 
----
+<details>
+<summary>
+  <a href="https://space.bilibili.com/400201485"><img align="right" alt="Bilibili" src="./assets/bilibili.svg" width="72"></a>
+  <a href="https://dcloud9.top/"><img align="right" alt="DCloud9 博客" src="./assets/dcloud.svg" width="88"></a>
+  技术栈
+</summary>
 
-## 🛠️ Equipments and Tools
+- **语言**　C++ · Python · TypeScript · Go · C
+- **机器人与视觉**　ROS 2 · OpenCV · 强化学习
+- **开发环境**　Ubuntu · Windows · VS Code · Git · Qt · Docker · Cloudflare
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
----
-
-## 💻 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-RL-8A2BE2?style=for-the-badge)
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dmouD&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dmouD&layout=compact&theme=default)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=dmouD&theme=default)
+</details>

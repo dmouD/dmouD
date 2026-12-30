@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206" height="42" viewBox="0 0 206 42">
+<title>Easy-statemachine</title>
+<style>text{fill:#176aca}@media (prefers-color-scheme: dark){text{fill:#78b6ff}}</style>
+<g transform="translate(13 8) scale(.65)">
+  <defs><linearGradient id="orange" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#ff9b5d"/><stop offset="1" stop-color="#e84a29"/></linearGradient></defs>
+  <rect width="40" height="40" rx="11" fill="url(#orange)"/>
+  <g fill="none" stroke="#fff" stroke-width="2.6"><path d="M11 16v9m1-5h9q8 0 8-7"/><circle cx="11" cy="12" r="3.4"/><circle cx="11" cy="28" r="3.4"/><circle cx="29" cy="11" r="3.4"/></g>
+</g>
+<text x="48" y="26.6" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="16">Easy-statemachine</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="140" height="42" viewBox="0 0 140 42">
+<title>RouterAPI</title>
+<style>text{fill:#176aca}@media (prefers-color-scheme: dark){text{fill:#78b6ff}}</style>
+<g transform="translate(13 8) scale(.65)">
+  <defs>
+    <linearGradient id="ink" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#557BFF"/>
+      <stop offset="1" stop-color="#2445E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#ink)"/>
+  <path d="M8 20.5 20 27l12-6.5v5L20 32 8 25.5Z" fill="#BFD7FF"/>
+  <path d="M20 8 33 15.2 20 22.4 7 15.2ZM20 13 16 15.2 20 17.4 24 15.2Z" fill-rule="evenodd" fill="white"/>
+</g>
+<text x="48" y="26.6" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="16">RouterAPI</text>
+</svg>
