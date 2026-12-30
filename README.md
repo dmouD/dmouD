@@ -13,15 +13,13 @@
 
 <div><img src="./assets/divider.svg" alt="" width="100%" height="1"></div>
 
-<details>
-<summary>
+<p>
   <a href="https://space.bilibili.com/400201485"><img align="right" alt="Bilibili" src="./assets/bilibili.svg" width="72"></a>
   <a href="https://dcloud9.top/"><img align="right" alt="DCloud9 博客" src="./assets/dcloud.svg" width="88"></a>
-  技术栈
-</summary>
+  <strong>技术栈</strong>
+</p>
 
-- **语言**　C++ · Python · TypeScript · Go · C
-- **机器人与视觉**　ROS 2 · OpenCV · 强化学习
-- **开发环境**　Ubuntu · Windows · VS Code · Git · Qt · Docker · Cloudflare
-
-</details>
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/stack-small.svg">
+  <img src="./assets/stack.svg" width="100%" alt="编程语言 · C / C++、Python、Go、TypeScript。机器人与 AI · ROS 2、OpenCV、YOLO、强化学习。应用开发 · React、Node.js、Qt、Tailwind CSS。构建与部署 · CMake、Vite、Docker、Cloudflare。开发环境 · VS Code、Git、Ubuntu、Windows">
+</picture>
